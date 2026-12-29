@@ -1,0 +1,42 @@
+====================================
+ ALFIDO TECH INTERNSHIP TASK 2
+ Algorithms & Problem Solving
+====================================
+
+All test cases passed!
+
+EXTRA MERGE SORT TEST
+
+EXTRA BINARY SEARCH TEST
+2
+-1
+1 3 4 7 9 
+
+MERGE SORT
+Before sorting: 38 12 27 5 19 42 7 
+After sorting: 5 7 12 19 27 38 42 
+
+BINARY SEARCH
+
+EXTRA INTERVAL TEST
+Selected: 3
+[1, 2)
+[2, 3)
+[3, 4)
+Element 27 found at index 4
+
+INTERVAL SCHEDULING
+Selected intervals:
+[1, 3)
+[4, 7)
+[8, 9)
+Total selected: 3
+
+RUNTIME ANALYSIS
+Input Size     Merge Sort (ms)     Binary Search (ms)       Interval Scheduling (ms)
+1000           0.662               0.973                    0.199
+5000           3.582               0.794                    0.989
+10000          7.227               0.728                    2.007
+50000          36.281              0.853                    13.054
+
+Program completed successfully!
